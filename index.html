@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Bizarre Sky</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <button id="btn" class="circle-btn">VER</button>
+
+    <div id="content" class="content hidden">
+        <p>Así se veía el cielo cuando naciste:</p>
+    
+        <img src="img/descarga.png" alt="Cielo" class="sky-img">
+    </div>
+    
+
+</div>
+
+<script>
+const btn = document.getElementById("btn");
+const content = document.getElementById("content");
+
+btn.addEventListener("click", () => {
+    content.classList.toggle("hidden");
+});
+</script>
+
+</body>
+</html>
